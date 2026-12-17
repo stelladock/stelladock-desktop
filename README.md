@@ -1,4 +1,21 @@
-# StellaDock para escritorio
+<h1 align="center">
+  <img src=".github/readme/icon.png" width="72" height="72" alt=""><br>
+  StellaDock para escritorio
+</h1>
+
+<p align="center">
+  <a href="https://github.com/stelladock/stelladock-desktop/releases/latest"><img alt="Última versión" src="https://img.shields.io/github/v/release/stelladock/stelladock-desktop?style=flat-square&labelColor=0F0F10&color=2A2A2E&label=versi%C3%B3n"></a>
+  <a href="https://github.com/stelladock/stelladock-desktop/releases"><img alt="Descargas" src="https://img.shields.io/github/downloads/stelladock/stelladock-desktop/total?style=flat-square&labelColor=0F0F10&color=2A2A2E&label=descargas"></a>
+  <img alt="Plataformas: Windows y Linux" src="https://img.shields.io/badge/plataformas-Windows_%7C_Linux-2A2A2E?style=flat-square&labelColor=0F0F10">
+  <img alt="Cada versión incluye SHA256SUMS.txt" src="https://img.shields.io/badge/SHA256-en_cada_versi%C3%B3n-2A2A2E?style=flat-square&labelColor=0F0F10">
+</p>
+
+<p align="center"><b>Tu equipo y tus agentes de IA, en su propia ventana.</b></p>
+
+<p align="center">
+  <a href="https://github.com/stelladock/stelladock-desktop/releases/latest"><img alt="Descargar para Windows" src="https://img.shields.io/badge/Descargar-Windows-DCF43C?style=for-the-badge&labelColor=0F0F10"></a>
+  <a href="https://github.com/stelladock/stelladock-desktop/releases/latest"><img alt="Descargar para Linux" src="https://img.shields.io/badge/Descargar-Linux-DCF43C?style=for-the-badge&labelColor=0F0F10"></a>
+</p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset=".github/readme/hero-desktop-oscuro.webp">
